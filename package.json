@@ -1,0 +1,24 @@
+{
+  "name": "CR-MINI-pairbot",
+  "version": "5.0.0",
+  "description": "CR Mini Bot  by Chatumina And Rehan - WhatsApp Pair Bot with Multi Tools",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.8",
+    "@distube/ytdl-core": "^4.14.3",
+    "axios": "^1.6.7",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "form-data": "^4.0.0",
+    "moment-timezone": "^0.5.45",
+    "pino": "^8.17.2",
+    "qrcode-terminal": "^0.12.0",
+    "yt-search": "^2.11.1"
+  }
+}
